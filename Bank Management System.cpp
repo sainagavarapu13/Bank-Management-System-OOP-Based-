@@ -8,7 +8,7 @@ private:
     int accountNumber;
     double balance;
 
-public:
+public:       
     BankAccount() {
         balance = 0;
     }
